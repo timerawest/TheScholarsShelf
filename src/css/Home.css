@@ -1,0 +1,64 @@
+
+.hero {
+    display: flex;
+    color: #4799be;
+    padding: 50px 20px; 
+    background-color: #fff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.hero-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 20px;
+}
+
+.hero-text {
+    font-size: 20px;
+    padding-top: 100px;
+    margin-bottom: 5x;
+    text-align: center;
+    align-content: center;
+    color: #000000;
+}
+
+.hero-description {
+    font-size: 50px;
+    padding-top: 30px;
+    justify-content: center;
+    text-align: center;
+    font-weight: bold;
+    color: #4799be;
+    margin-bottom: 30px;
+}
+
+.hero-image {
+    flex: 1;
+    background: url('Images/Front.jpg') no-repeat;
+    background-position: 200px 30px; 
+     background-size: 60%; 
+
+}
+.hero-button {
+    font-size: 50px;
+    padding: 40px 40px; 
+    border-radius: 40px;
+    margin-bottom: 100px;
+    text-decoration: none;
+    text-align: center;
+    background-color: #4799be;
+    color: #fff;
+}
+
+.hero-button-link {
+    text-decoration: none;
+    color: #fff
+}
+
+
+.hero-button:hover {
+    background-color: #397896;
+    color: #000;
+}

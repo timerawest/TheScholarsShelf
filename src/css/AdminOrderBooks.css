@@ -1,0 +1,187 @@
+.wholesale-page {
+  padding: 25px;
+  font-family: Arial, sans-serif;
+}
+
+/* =======================
+   CREATE ORDER SECTION
+======================= */
+.wholesale-page .create-order-section {
+  border: 1px solid #ddd;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+  background: #fafafa;
+}
+
+.wholesale-page .create-order-section input {
+  padding: 8px;
+  margin-bottom: 10px;
+  width: 250px;
+}
+
+/* =======================
+   BOOK LIST (WHOLESALE ONLY)
+======================= */
+.wholesale-page .book-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* IMPORTANT: scoped so it DOES NOT affect BookCard */
+.wholesale-page .book-item {
+  display: flex;
+  justify-content: space-between;
+  width: 250px;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background: white;
+}
+
+.wholesale-page .book-item button {
+  padding: 5px 10px;
+  color:#ffffff;
+  background-color: #007bff;
+  border:none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* =======================
+   ORDER ITEMS
+======================= */
+.wholesale-page .order-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.wholesale-page .order-item input {
+  width: 80px;
+  padding: 5px;
+}
+
+/* =======================
+   CREATE BUTTON
+======================= */
+.wholesale-page .create-btn {
+  margin-top: 10px;
+  padding: 10px 15px;
+  background: #007bff;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.wholesale-page .create-btn:hover {
+  background: #0056b3;
+}
+
+/* =======================
+   ORDERS SECTION
+======================= */
+.wholesale-page .orders-section {
+  margin-top: 20px;
+}
+
+/* =======================
+   ORDER CARD
+======================= */
+.wholesale-page .order-card {
+  border: 1px solid #ddd;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  background: white;
+}
+
+/* =======================
+   NEW: ORDER ROW LAYOUT (FIXED SPACING)
+======================= */
+.wholesale-page .order-line {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.wholesale-page .order-line .col {
+  flex: 1;
+  font-size: 14px;
+}
+
+/* Supplier */
+.wholesale-page .order-supplier {
+  font-weight: 600;
+  color: #333;
+}
+
+/* Status */
+.wholesale-page .order-status {
+  text-align: center;
+}
+
+.wholesale-page .order-status.received {
+  color: green;
+}
+
+.wholesale-page .order-status.pending {
+  color: orange;
+}
+
+/* Cost */
+.wholesale-page .order-cost {
+  text-align: right;
+  font-weight: 500;
+}
+
+/* Button styling (clean override) */
+.wholesale-page .order-line button {
+  padding: 6px 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: green;
+  color: white;
+  white-space: nowrap;
+}
+
+.wholesale-page .order-line button:hover {
+  background: darkgreen;
+}
+
+/* Items list */
+.wholesale-page .order-items {
+  margin-top: 10px;
+  padding-left: 10px;
+}
+
+.wholesale-page .order-item-row {
+  font-size: 13px;
+  color: #555;
+  margin-bottom: 3px;
+}
+
+/* Received label */
+.wholesale-page .received-text {
+  color: green;
+  font-weight: bold;
+}
+
+.book-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.book-stock {
+  font-size: 13px;
+  color: #666;
+}

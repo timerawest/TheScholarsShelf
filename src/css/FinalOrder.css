@@ -1,0 +1,136 @@
+/* =========================
+   CONTAINER
+========================= */
+.checkout-container {
+  max-width: 850px;
+  margin: 30px auto;
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.checkout-container h1{
+  text-align: center;
+  font-size: 40px;
+  margin-bottom: 20px;;
+}
+
+/* =========================
+   SECTIONS (CARDS)
+========================= */
+.user-info,
+.cart-summary {
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 16px;
+
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  transition: all 0.25s ease;
+}
+
+.user-info:hover,
+.cart-summary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.12);
+}
+
+/* =========================
+   HEADINGS
+========================= */
+.user-info h2,
+.cart-summary h2 {
+  margin-bottom: 15px;
+  text-align: center;
+  color: #222;
+  font-size: 22px;
+}
+
+/* =========================
+   CHECKOUT ITEMS
+========================= */
+.checkout-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+
+  font-size: 15px;
+  color: #333;
+}
+
+.checkout-item:last-child {
+  border-bottom: none;
+}
+
+/* =========================
+   TOTAL SECTION
+========================= */
+.cart-summary .total {
+  margin-top: 15px;
+  text-align: center;
+  font-size: 18px;
+  font-weight: 600;
+  display: flex;
+  justify-content: space-between;
+}
+
+.cart-summary h3 {
+  margin-top: 15px;
+  text-align: center;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* =========================
+   BUTTON
+========================= */
+.place-order-btn {
+  width: 100%;
+  padding: 14px;
+  margin-top: 30px;
+  text-decoration: none;
+  text-align: center;
+
+
+  background: linear-gradient(135deg, #28a745, #1e7e34);
+  color: white;
+
+  border: none;
+  border-radius: 12px;
+
+  font-size: 16px;
+  font-weight: 600;
+
+  transition: all 0.25s ease;
+}
+
+.place-order-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(40, 167, 69, 0.3);
+  opacity: 0.95;
+  cursor: pointer;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 600px) {
+  .checkout-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+  }
+
+  .cart-summary .total {
+    flex-direction: column;
+    gap: 5px;
+  }
+}

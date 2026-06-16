@@ -1,0 +1,62 @@
+[
+  {
+    "firstName": "John",
+    "lastName": "Admin",
+    "username": "john.admin@gmail.com",
+    "createdAt": "2025-05-10T10:15:00Z"
+  },
+  {
+    "firstName": "Sarah",
+    "lastName": "Connor",
+    "username": "sarah.connor@gmail.com",
+    "createdAt": "2025-06-02T14:20:00Z"
+  },
+  {
+    "firstName": "Michael",
+    "lastName": "Reed",
+    "username": "michael.reed@gmail.com",
+    "createdAt": "2025-06-18T09:45:00Z"
+  },
+  {
+    "firstName": "Emily",
+    "lastName": "Clark",
+    "username": "emily.clark@gmail.com",
+    "createdAt": "2025-07-01T12:10:00Z"
+  },
+  {
+    "firstName": "David",
+    "lastName": "Nguyen",
+    "username": "david.nguyen@gmail.com",
+    "createdAt": "2025-07-15T16:30:00Z"
+  },
+  {
+    "firstName": "Jessica",
+    "lastName": "Martinez",
+    "username": "jessica.martinez@gmail.com",
+    "createdAt": "2025-08-03T11:05:00Z"
+  },
+  {
+    "firstName": "Daniel",
+    "lastName": "Kim",
+    "username": "daniel.kim@gmail.com",
+    "createdAt": "2025-08-22T13:50:00Z"
+  },
+  {
+    "firstName": "Olivia",
+    "lastName": "Brown",
+    "username": "olivia.brown@gmail.com",
+    "createdAt": "2025-09-05T08:40:00Z"
+  },
+  {
+    "firstName": "James",
+    "lastName": "Wilson",
+    "username": "james.wilson@gmail.com",
+    "createdAt": "2025-09-19T17:25:00Z"
+  },
+  {
+    "firstName": "Sophia",
+    "lastName": "Lee",
+    "username": "sophia.lee@gmail.com",
+    "createdAt": "2025-10-01T15:10:00Z"
+  }
+]

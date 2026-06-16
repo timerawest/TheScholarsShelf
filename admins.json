@@ -1,0 +1,37 @@
+[
+  {
+    "firstName": "John",
+    "lastName": "Smith",
+    "username": "admin1@bookstore.com",
+    "password": "$2b$10$examplehashedpassword1",
+    "role": "admin"
+  },
+  {
+    "firstName": "Sarah",
+    "lastName": "Johnson",
+    "username": "admin2@bookstore.com",
+    "password": "$2b$10$examplehashedpassword2",
+    "role": "admin"
+  },
+  {
+    "firstName": "Michael",
+    "lastName": "Brown",
+    "username": "mike.admin@bookstore.com",
+    "password": "$2b$10$examplehashedpassword3",
+    "role": "admin"
+  },
+  {
+    "firstName": "Emily",
+    "lastName": "Davis",
+    "username": "emily.admin@bookstore.com",
+    "password": "$2b$10$examplehashedpassword4",
+    "role": "admin"
+  },
+  {
+    "firstName": "David",
+    "lastName": "Wilson",
+    "username": "david.admin@bookstore.com",
+    "password": "$2b$10$examplehashedpassword5",
+    "role": "admin"
+  }
+]

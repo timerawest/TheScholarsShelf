@@ -1,0 +1,70 @@
+.admins-container {
+  max-width: 800px;
+  margin: auto;
+  padding: 30px 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Title */
+.admins-container h1 {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+/* Add admin */
+.add-admin {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.add-admin input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.add-admin button {
+  padding: 10px 15px;
+  border: none;
+  background: #007bff;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.add-admin button:hover {
+  background: #0056b3;
+}
+
+/* List */
+.admin-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Card */
+.admin-card {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  border: 1px solid #eee;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+}
+
+.admin-name {
+  font-weight: 600;
+}
+
+.admin-email {
+  font-size: 14px;
+  color: #666;
+}
+
+/* States */
+.loading, .empty {
+  text-align: center;
+  color: #888;
+}

@@ -1,0 +1,139 @@
+/* =========================
+   BOOK LIST CONTAINER
+========================= */
+.book-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px; /* same spacing between cards */
+  margin-top: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* =========================
+   BOOK CARD (UNIFORM SIZE)
+========================= */
+.book-card {
+  display: flex;
+  flex-direction: column;
+
+  width: calc(100% / 8 - 20px);
+  min-width: 100px;
+
+  height: 500px; /*  fixed height = all cards identical */
+
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  overflow: hidden;
+
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+
+  transition: transform 0.2s ease;
+}
+
+.book-card:hover {
+  transform: scale(1.05);
+}
+
+/* =========================
+   IMAGE (FORCED UNIFORM SIZE)
+========================= */
+.book-image {
+  width: 100%;
+  height: 320px;        /*  ALL images same height */
+  object-fit: cover;    /* crops image instead of stretching */
+  flex-shrink: 0;
+}
+
+/* =========================
+   DESCRIPTION AREA
+========================= */
+.book-card-desc {
+  flex: 1;
+  padding: 8px;
+  text-align: center;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 3px;
+
+  overflow: hidden;
+}
+
+.book-title {
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.book-author,
+.book-price,
+.book-stock {
+  font-size: 12px;
+}
+
+/* =========================
+   BUTTON SECTION
+========================= */
+.book-card-buy {
+  padding-bottom: 10px;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+/* Buttons */
+.btn {
+  background-color: #3498db;
+  color: white;
+  padding: 6px 10px;
+  border-radius: 5px;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  font-size: 12px;
+  transition: background 0.2s ease;
+}
+
+.btn:hover {
+  background-color: #2980b9;
+}
+
+/* Admin buttons */
+.edit {
+  background-color: #2ecc71;
+}
+
+.edit:hover {
+  background-color: #27ae60;
+}
+
+.delete {
+  background-color: #e74c3c;
+}
+
+.delete:hover {
+  background-color: #c0392b;
+}
+
+/* =========================
+   RESPONSIVE GRID
+========================= */
+@media (max-width: 1200px) {
+  .book-card {
+    width: calc(100% / 4 - 20px);
+  }
+}
+
+@media (max-width: 768px) {
+  .book-card {
+    width: calc(100% / 2 - 20px);
+  }
+}
+
+@media (max-width: 480px) {
+  .book-card {
+    width: 100%;
+  }
+}

@@ -1,0 +1,114 @@
+/* =========================
+   PAGE LAYOUT
+========================= */
+.admin-orders-page {
+  padding: 25px;
+  font-family: Arial, sans-serif;
+  background: #f7f8fa;
+  min-height: 100vh;
+}
+
+.admin-orders-page h1 {
+  margin-bottom: 20px;
+  font-size: 24px;
+  color: #222;
+}
+
+/* =========================
+   CHART CONTAINER
+========================= */
+.chart-container {
+  width: 100%;
+  height: 320px;
+  background: #fff;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  margin-bottom: 25px;
+}
+
+/* =========================
+   ORDER LIST
+========================= */
+.orders-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+/* ORDER ITEM */
+.order-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 12px 15px;
+  margin-bottom: 10px;
+
+  background: #fff;
+  border: 1px solid #e6e6e6;
+  border-radius: 8px;
+
+  transition: transform 0.1s ease;
+}
+
+.order-item:hover {
+  transform: scale(1.01);
+}
+
+/* ORDER TEXT */
+.order-info {
+  font-size: 14px;
+  color: #333;
+}
+
+.order-info strong {
+  color: #000;
+}
+
+/* STATUS COLORS */
+.status-completed {
+  color: #2e7d32;
+  font-weight: bold;
+}
+
+.status-processing {
+  color: #ef6c00;
+  font-weight: bold;
+}
+
+/* =========================
+   BUTTON
+========================= */
+.complete-btn {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 5px;
+
+  background: #4caf50;
+  color: white;
+
+  cursor: pointer;
+  font-size: 12px;
+
+  transition: background 0.2s ease;
+}
+
+.complete-btn:hover {
+  background: #388e3c;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+  .order-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .chart-container {
+    height: 260px;
+  }
+}

@@ -1,0 +1,23 @@
+[
+  { "firstName": "Emma", "lastName": "Johnson", "username": "emma.johnson1@gmail.com" },
+  { "firstName": "Liam", "lastName": "Smith", "username": "liam.smith22@gmail.com" },
+  { "firstName": "Olivia", "lastName": "Williams", "username": "olivia.williams3@gmail.com" },
+  { "firstName": "Noah", "lastName": "Brown", "username": "noah.brown44@gmail.com" },
+  { "firstName": "Ava", "lastName": "Jones", "username": "ava.jones55@gmail.com" },
+  { "firstName": "Elijah", "lastName": "Garcia", "username": "elijah.garcia66@gmail.com" },
+  { "firstName": "Sophia", "lastName": "Miller", "username": "sophia.miller77@gmail.com" },
+  { "firstName": "Lucas", "lastName": "Davis", "username": "lucas.davis88@gmail.com" },
+  { "firstName": "Isabella", "lastName": "Rodriguez", "username": "isabella.rodriguez9@gmail.com" },
+  { "firstName": "Mason", "lastName": "Martinez", "username": "mason.martinez10@gmail.com" },
+
+  { "firstName": "Mia", "lastName": "Hernandez", "username": "mia.hernandez11@gmail.com" },
+  { "firstName": "Ethan", "lastName": "Lopez", "username": "ethan.lopez12@gmail.com" },
+  { "firstName": "Charlotte", "lastName": "Gonzalez", "username": "charlotte.gonzalez13@gmail.com" },
+  { "firstName": "James", "lastName": "Wilson", "username": "james.wilson14@gmail.com" },
+  { "firstName": "Amelia", "lastName": "Anderson", "username": "amelia.anderson15@gmail.com" },
+  { "firstName": "Benjamin", "lastName": "Thomas", "username": "benjamin.thomas16@gmail.com" },
+  { "firstName": "Harper", "lastName": "Taylor", "username": "harper.taylor17@gmail.com" },
+  { "firstName": "Logan", "lastName": "Moore", "username": "logan.moore18@gmail.com" },
+  { "firstName": "Evelyn", "lastName": "Jackson", "username": "evelyn.jackson19@gmail.com" },
+  { "firstName": "Alexander", "lastName": "Martin", "username": "alexander.martin20@gmail.com" }
+]

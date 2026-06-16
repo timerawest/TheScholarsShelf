@@ -1,0 +1,90 @@
+.create-login-page {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 750px;
+    background-color: #fff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.create-login-container {
+    max-width: 400px;
+    padding: 100px;
+    border: 1px solid #ccc;
+    border-radius: 50px;
+    background-color: #4799be;
+}
+
+.create-login-container h2 {
+    text-align: center;
+    font-size: 50px;
+    margin-bottom: 30px;
+    margin-top: 0px;;
+}
+
+.create-login-container .create-form-group-small {
+    margin-bottom: 15px;
+    gap: 200px;
+    display: inline-block;
+}
+
+.create-login-container .create-form-group-small label {
+    margin-bottom: 5px;
+    font-weight: bold;
+    display: block;
+}
+
+.create-login-container .create-form-group-small input{
+    width: 168px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 15px;
+    margin-right: 10px;
+}
+
+.create-login-container .create-form-group-small select {
+    width: 200px;
+    height: 20px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 15px;
+}
+
+.create-login-container .create-form-group {
+    margin-bottom: 15px;
+}
+
+.create-login-container .create-form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.create-login-container .create-form-group input{
+    width: 370px;
+    height: 20px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 15px;
+}
+
+.create-login-container .create-form-group select {
+    width: 105%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 15px;
+}
+
+.create-login-container .btn-create {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 30px;
+    height: 50px;
+    width: 390px;
+    border-radius: 15px;
+    border-color: #fff;
+    background-color: #84c7e6;
+}
