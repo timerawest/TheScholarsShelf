@@ -1,4 +1,4 @@
-# Rare Bookstore Management System
+# Bookstore Management System - Scholar's Shelf
 
 A full-stack MERN (MongoDB, Express.js, React, Node.js) web application designed to automate inventory management, sales processing, customer ordering, and manufacturer restocking for a rare bookstore.
 
